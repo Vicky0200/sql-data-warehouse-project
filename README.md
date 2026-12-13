@@ -87,11 +87,17 @@ sql-data-warehouse-project/
 └── LICENSE                             # MIT License
 ```
 
-🛡️ License
-This project is licensed under the MIT License. You are free to use, modify, and share this project with proper attribution.
+---
 
-👨‍💻 About Me
-Hi, I'm Vicky Kumar, a BCA student passionate about SQL, Database Management Systems (DBMS), Data Engineering, and Software Development. I enjoy building structured, first-principles backend and data projects that bridge raw data with actionable insights.
+## 🛡️ License
+
+This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
+
+---
+
+## 👨‍💻 About Me
+
+Hi, I'm **Vicky Kumar**, a **BCA student** passionate about **SQL, Database Management Systems (DBMS), Data Engineering, and Software Development**. I enjoy building structured, first-principles backend and data projects that bridge raw data with actionable insights.
 
 Feel free to connect with me:
 
