@@ -11,7 +11,7 @@ Script Purpose:
 
 WARNING:
 	Running this script will drop the entire 'Datawarehouse' database
-	if it exists. All data in the databse will be permanently deleted.
+	if it exists. All data in the database will be permanently deleted.
 	Proceed with caution and ensure you have proper backups before 
 	running this script.
 */
@@ -19,7 +19,7 @@ WARNING:
 USE master;
 GO
 
---Drop and recreate the 'DataWarehouse' databse
+--Drop and recreate the 'DataWarehouse' database
 IF EXISTS(SELECT 1 FROM sys.databases WHERE name='DataWarehouse')
 BEGIN
  ALTER DATABASE DataWarehouse SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
